@@ -1,4 +1,4 @@
-name: arcticdb
+name: enterpriseArctic
 channels:
   - conda-forge
 dependencies:
